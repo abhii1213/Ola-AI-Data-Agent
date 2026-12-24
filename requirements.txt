@@ -1,0 +1,6 @@
+langchain
+langgraph
+langchain-ollama
+pydantic
+psycopg2-binary
+dotenv
